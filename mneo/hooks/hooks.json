@@ -7,7 +7,7 @@
             "type": "mcp_tool",
             "server": "plugin:mneo:mneo",
             "tool": "context",
-            "input": { "prompt": "${prompt}", "path": "${user_config.vault}", "format": "hook" },
+            "input": { "prompt": "${prompt}", "format": "hook" },
             "timeout": 15
           }
         ]

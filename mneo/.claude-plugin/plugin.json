@@ -1,16 +1,13 @@
 {
   "name": "mneo",
-  "version": "0.1.0",
-  "description": "Connects Mneo, the versioned context store for agents, and on every prompt hands the agent the files of your vault the prompt may bear on.",
-  "author": { "name": "Mneo", "url": "https://usemneo.com" },
+  "version": "0.2.0",
+  "description": "Connects Mneo, the versioned context store for agents, and on every prompt hands the agent the files of your vaults the prompt may bear on.",
+  "author": {
+    "name": "Mneo",
+    "url": "https://usemneo.com"
+  },
   "homepage": "https://usemneo.com",
   "userConfig": {
-    "vault": {
-      "type": "string",
-      "title": "Vault",
-      "description": "The vault the prompt hook ranks, as /<vault> with the leading slash, e.g. /notes",
-      "required": true
-    },
     "session_note": {
       "type": "boolean",
       "title": "Session note",

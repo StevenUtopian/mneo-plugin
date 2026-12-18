@@ -9,8 +9,8 @@
     {
       "name": "mneo",
       "source": "./mneo",
-      "version": "0.1.0",
-      "description": "Connects Mneo and, on every prompt, hands the agent the files of your vault the prompt may bear on."
+      "version": "0.2.0",
+      "description": "Connects Mneo and, on every prompt, hands the agent the files of your vaults the prompt may bear on."
     }
   ]
 }
