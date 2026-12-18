@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "plugin:mneo:mneo",
+            "tool": "context",
+            "input": { "prompt": "${prompt}", "path": "${user_config.vault}", "format": "hook" },
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/session-note.sh\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
