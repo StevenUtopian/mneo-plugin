@@ -1,5 +1,17 @@
 {
   "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/host-check.sh\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
     "UserPromptSubmit": [
       {
         "hooks": [
@@ -7,7 +19,10 @@
             "type": "mcp_tool",
             "server": "plugin:mneo:mneo",
             "tool": "context",
-            "input": { "prompt": "${prompt}", "format": "hook" },
+            "input": {
+              "prompt": "${prompt}",
+              "format": "hook"
+            },
             "timeout": 15
           }
         ]

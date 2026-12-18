@@ -1,6 +1,6 @@
 {
   "name": "mneo",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Connects Mneo, the versioned context store for agents, and on every prompt hands the agent the files of your vaults the prompt may bear on.",
   "author": {
     "name": "Mneo",
